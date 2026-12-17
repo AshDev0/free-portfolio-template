@@ -6,6 +6,7 @@ Na designer ka kharcha, na hosting ka. Sirf ek file edit karo aur Vercel pe live
 Made with ❤️ by **[Dev Jugaad](https://www.youtube.com/@devjugaad)** — AI tools aur dev jugaad, Hindi mein.
 
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FAshDev0%2Ffree-portfolio-template&project-name=my-portfolio&repository-name=my-portfolio)
+👀 **Live demo:** [devjugaad-portfolio.vercel.app](https://devjugaad-portfolio.vercel.app)
 
 ---
 
